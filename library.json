@@ -1,0 +1,46 @@
+{
+  "name": "Revduino",
+  "version": "0.1.0",
+  "description": "Arduino librairy to write I2C targets / slaves (non-master).",
+  "keywords": "i2c, slave, target",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/willGuimont/I2CTarget"
+  },
+  "authors": [
+    {
+      "name": "William Guimont-Martin",
+      "email": "willGuimont@gmail.com",
+      "url": "https://willguimont.com/",
+      "maintainer": true
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "homepage": "https://github.com/willGuimont/I2CTarget",
+  "dependencies": {
+  },
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": [
+    "I2CTarget.h"
+  ],
+  "build": {
+    "srcFilter": [
+      "+<*>",
+      "-<main.cpp>"
+    ]
+  },
+  "export": {
+    "include": [
+      "include",
+      "src",
+      "examples",
+      "library.json",
+      "README.md",
+      "LICENSE"
+    ],
+    "exclude": [
+      "src/main.cpp"
+    ]
+  }
+}
