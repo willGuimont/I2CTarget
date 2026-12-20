@@ -1,5 +1,5 @@
 {
-  "name": "Revduino",
+  "name": "I2CTarget",
   "version": "0.1.0",
   "description": "Arduino librairy to write I2C targets / slaves (non-master).",
   "keywords": "i2c, slave, target",
